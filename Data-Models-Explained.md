@@ -6,7 +6,9 @@ Take a look at the models: [https://github.com/techguy9984/TBA-API/tree/master/T
 For example, the **Event** model contains a variable called **name**. 
 This value stores the name of the event that was pulled. It can
 be accessed like such:  
-`Event e = // some event pull code, we'll get to this later`
+`Event e = // some event pull code, we'll get to this later`  
 `System.out.println(e.name);`
 
 All variables can be accessed using this method. The important thing to remember is, the models don't have get methods, just use the general format: _model.variable_.
+
+There are several other models that are returned for a few methods, such as the **Ranking** model. They all use the same design pattern, so data accessing is the same across the board.
