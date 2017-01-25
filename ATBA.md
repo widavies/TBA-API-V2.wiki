@@ -10,4 +10,4 @@ Here's a quick example of using ATBA:
 `Team t = at.getTeam();`  
 `Event e = at.getEvent();`  
 
-If you're an advanced user, let me know if you'd like more things like this to make things more interesting. Although most people who code in Java should understand constructors, the concept of methods failing without setting required parameters would have confused me as a beginner as well. I'll eventually add checking for this. Thanks!
+If you're an advanced user, let me know if you'd like more things like this to make things more useful. Although most people who code in Java should understand constructors, the concept of methods failing without setting required parameters  however might have confused me as a beginner . I'll eventually add checking for this. Thanks!
