@@ -1,5 +1,5 @@
 All the data is really easy to pull. Let's say you want to pull an **Event** model from the Blue Alliance. 
-The pull methods in the **TBA** class are named the same as they are on the [https://www.thebluealliance.com/apidocs](https://www.thebluealliance.com/apidocs) page. Every method is documented and will show the required parameters (and example parameters) and what the method returns. You can also find this information the on TBA API page. Here are some examples of pulling data:
+The pull methods in the **TBA** class are named the same as they are on the [https://www.thebluealliance.com/apidocs](https://www.thebluealliance.com/apidocs) page. Every method is documented and will show the required parameters (and example parameters) and what the method returns. You can also find this information the on TBA API page. Here are some examples of pulling data:  
 `Event e = tba.getEvent("casd", 2016)`  
 `Team t = tba.getTeam(4859)`  
 `Team[] teams = tba.getTeams("casd", 2016)`  
