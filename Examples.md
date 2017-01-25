@@ -1,4 +1,4 @@
-As per a user's request, I'm adding several examples (let me know if you'd like anymore). I'll list a goal or objective, and then the code to satisfy that objective. 
+As per a user's request, I'm adding several examples (let me know if you'd like more). I'll list a goal or objective, and then the code to satisfy that objective. 
 
 Objective: Pull a team with their FRC number and display some general information.
 Code: [http://pastebin.com/zpZ63vzc](http://pastebin.com/zpZ63vzc)
