@@ -9,7 +9,7 @@ Data can be pulled two different ways.
 
 In this tutorial, I'll describe all the methods using the **TBA** class, but if you'd like to be more organized, you can also use any of the four data pull classes.
 
-After you've set your APPID, create a new TBA object like so:
+After you've set your APPID, create a new TBA object like so:  
 `TBA tba = new TBA();`
 
 You're ready to start pulling data!
