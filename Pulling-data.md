@@ -8,6 +8,8 @@ The pull methods in the **TBA** class are named the same as they are on the [htt
 
 Some methods return a single model, some return an array, some return arrays of strings. All the methods are clearly documented. The general format is: pull the data you want, see what model it returns, look at that model's class, and see what data you have to work with.
 
+On a sidenote, if you ever need to print out a model to the console, check out the **Test** class. It will give you a start on all the system.outs.
+
 When pulling an **Event** model, you have some more customization options. Events contain a lot of stuff: teams, matches, alliances, stuff like that. By default, the TBA server doesn't deliver these to you when you pull an event, which might be kind of inconvenient for you. So, I've added a way to configure what data is added to the **Event** model when it is pulled. Take a look at the settings class ([https://github.com/techguy9984/TBA-API/blob/master/TBA-API/src/com/cpjd/main/Settings.java](https://github.com/techguy9984/TBA-API/blob/master/TBA-API/src/com/cpjd/main/Settings.java)). Here are the different options you have to configure:
 
 `GET_EVENT_AWARDS` If true, all the awards won within the event will be added to the Event's Award[] array when the event is pulled.  
