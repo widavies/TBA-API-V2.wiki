@@ -2,9 +2,9 @@ ATBA is an alternative way to use the API. It takes a bit more knowledge of Java
 
 If you don't fill out some parameters, ATBA methods that use them will produce errors.
 
-Here's a quick example of using ATBA:
-`ATBA at = new ATBA(4859, 2016, "casd", "f1m1", "ne");`
-`Team t = at.getTeam();`
-`Event e = at.getEvent();`
+Here's a quick example of using ATBA:  
+`ATBA at = new ATBA(4859, 2016, "casd", "f1m1", "ne");`  
+`Team t = at.getTeam();`  
+`Event e = at.getEvent();`  
 
 If you're an advanced user, let me know if you'd like more things like this to make things more interesting. Although most people who code in Java should understand constructors, the concept of methods failing without setting required parameters would have confused me as a beginner as well. I'll eventually add checking for this. Thanks!
