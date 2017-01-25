@@ -5,7 +5,7 @@ My TBA-API contains every pull request found under **Team Requests**, **Event Re
 
 Data can be pulled two different ways.
 * Pulling data from the TBA class, which contains **all** of the pull requests.
-* Pulling data from **TeamRequest**, **EventRequest**, **MatchRequest**, or **DistrictRequest**. This four classes each contain their respective data pull requests.
+* Pulling data from **TeamRequest**, **EventRequest**, **MatchRequest**, or **DistrictRequest**. These four classes each contain their respective data pull requests.
 
 In this tutorial, I'll describe all the methods using the **TBA** class, but if you'd like to be more organized, you can also use any of the four data pull classes.
 
