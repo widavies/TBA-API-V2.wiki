@@ -12,7 +12,7 @@ When pulling an **Event** model, you have some more customization options. Event
 
 `GET_EVENT_AWARDS` If true, all the awards won within the event will be added to the Event's Award[] array when the event is pulled.  
 `GET_EVENT_TEAMS` If true, all the teams within this event will be added to the Event's Team[] array when the event is pulled.  
-`GET_EVENT_MATCHES` If true, all the matches within this event will be added to the Event's Match[] array when the event is pulled. 
+`GET_EVENT_MATCHES` If true, all the matches within this event will be added to the Event's Match[] array when the event is pulled.  
 `GET_EVENT_ALLIANCES` If true, all the alliances (picks & declines) will be added to the Event's Alliance[] array when the event is pulled.  
 `GET_EVENT_WEBCASTS` If true, all the webcasts will be added to the Event's  Webcast[] array when the event is pulled.  
 `FIND_TEAM_RANKINGS` If the GET_EVENT_TEAMS boolean is also true, then the Team[] array will be sorted by the teams ranking, with index 0 being the team in first place.  
