@@ -5,6 +5,7 @@ ATBA is most useful if you're pulling a lot of data with the same parameters (ye
 If you don't fill out some parameters, ATBA methods that use them will produce errors.
 
 Here's a quick example of using ATBA:  
+`ATBA.setID(...);`   
 `ATBA at = new ATBA(4859, 2016, "casd", "f1m1", "ne");`  
 `Team t = at.getTeam();`  
 `Event e = at.getEvent();`  
