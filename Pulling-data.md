@@ -1,10 +1,10 @@
 All the data is really easy to pull. Let's say you want to pull an **Event** model from the Blue Alliance. 
 The pull methods in the **TBA** class are named the same as they are on the [https://www.thebluealliance.com/apidocs](https://www.thebluealliance.com/apidocs) page. Every method is documented and will show the required parameters (and example parameters) as well as what the method returns. You can also find this information on TBA API page. Here are some examples of pulling data:  
-`Event e = tba.getEvent("casd", 2016)`  
-`Team t = tba.getTeam(4859)`  
-`Team[] teams = tba.getTeams("casd", 2016)`  
-`Match m = tba.getMatch(2016, "casd", "f1m1")`  
-`DistrictRanking[] rankings = tba.getDistrictRankings("ne", 2016)`  
+`Event e = tba.getEvent("casd", 2016);`  
+`Team t = tba.getTeam(4859);`  
+`Team[] teams = tba.getTeams("casd", 2016);`  
+`Match m = tba.getMatch(2016, "casd", "f1m1");`  
+`DistrictRanking[] rankings = tba.getDistrictRankings("ne", 2016);`  
 
 Some methods return a single model, some return an array, some return arrays of strings. All the methods are clear documented. The general format is, pull the data you want, see what model it returns, look at that model's class, and see what data you have to work with.
 
